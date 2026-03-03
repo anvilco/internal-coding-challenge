@@ -1,4 +1,4 @@
-// yarn swc-node scripts/get-pdfs.js --input data/templates.json
+// yarn swc-node scripts/get-pdfs.js --input data/people.json
 
 const lodash = require('lodash')
 const yargs = require('yargs/yargs')
@@ -31,7 +31,7 @@ async function main() {
 
     const data = JSON.parse(fs.readFileSync(inputPath, 'utf-8'))
 
-    console.log(`Processing ${data.length} templates from ${argv.input}`)
+    console.log(`Processing ${data.length} people from ${argv.input}`)
 
     // Process the data here
     // TODO: Add your PDF processing logic

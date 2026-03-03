@@ -3,7 +3,7 @@
 This repo contains a few things:
 
 - `scripts/get-pdfs.js` - the script you'll edit and run to get PDFs back from Anvil.
-- `data/templates.json` - the data you will use to locate the PDF template within Anvil, and the data to fill on each PDF.
+- `data/people.json` - the data you will use to locate the PDF template within Anvil, and the data to fill on each PDF.
 - various tools/infrastructure to run the script. How to use it below!
 
 --- 
